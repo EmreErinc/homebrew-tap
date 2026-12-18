@@ -2,7 +2,7 @@ class Envforge < Formula
   desc "AI-safe environment manager and secret provider CLI"
   homepage "https://envforge.tech"
   url "https://github.com/emreerinc/envforge/archive/refs/tags/v1.0.4.tar.gz"
-  sha256 "b94466f7f797e52f945ef437b9625a34a70eef082a59aa53ccd0147a9d1eca8b"
+  sha256 "4c89f3cf563c180aa5825eab17fdedef3e7a261691f0541c64843df1a158c1f5"
   license "Elastic-2.0"
   head "https://github.com/emreerinc/envforge.git", branch: "main"
 
